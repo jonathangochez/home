@@ -10,7 +10,7 @@
   ['Instagram','https://www.instagram.com/rfmlatino/'],
   ['Facebook','https://www.facebook.com/rfmlatino/'],
   ['YouTube','https://www.youtube.com/@rhythmfmlatino'],
-  ['TikTok','https://www.tiktok.com/@rfmlatino'],
+  ['TikTok','https://www.Tiktok.com/rfmlatino'],
   ['Correo','mailto:Helpdesk@mygochez.com']
  ];
  function currentSection(){
@@ -30,7 +30,7 @@
   const existingLang=document.querySelector('.rfm-lang');
   if(existingLang)existingLang.remove();
   const section=currentSection();
-  const legal=[['Términos de uso','https://www.mygochez.com/terms'],['Privacidad','https://www.mygochez.com/privacy.html'],['Cookies','https://www.mygochez.com/cookies.html'],['Derechos de autor','https://www.mygochez.com/copyright.html']];
+  const legal=[['Términos de uso','https://terms.mygochez.com/'],['Privacidad','https://privacy.mygochez.com/'],['Cookies','https://cookies.mygochez.com/'],['Derechos de autor','https://copyright.mygochez.com/']];
   inner.innerHTML='';
   const identity=document.createElement('div');identity.className='rfm-footer-identity';
   identity.innerHTML='<div class="rfm-emblem" aria-label="Emblema Rhythm FM Latino"><span class="rfm-emblem-ring"></span><span class="rfm-emblem-cube"></span><strong class="rfm-emblem-word">Rhythm FM</strong><span class="rfm-emblem-latino">LATINO</span></div><div class="rfm-footer-caption">Tu ritmo, tu radio</div>';
