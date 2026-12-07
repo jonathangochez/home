@@ -35,7 +35,7 @@
   const identity=document.createElement('div');identity.className='rfm-footer-identity';
   identity.innerHTML='<img class="rfm-footer-watermark" src="assets/rfm-logo.png" alt="Rhythm FM Latino" aria-hidden="true" loading="lazy">';
   inner.append(identity);
-  if('IntersectionObserver' in window){const footerObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){identity.classList.add('is-visible');footerObserver.disconnect();}});},{threshold:.08,rootMargin:'0px 0px -8% 0px'});footerObserver.observe(identity);}else{identity.classList.add('is-visible');}
+  if('IntersectionObserver' in window){const footerObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{identity.classList.toggle('is-visible',entry.isIntersecting);});},{threshold:.08,rootMargin:'0px 0px -8% 0px'});footerObserver.observe(identity);}else{identity.classList.add('is-visible');}
   function col(title,items){const el=document.createElement('div');el.className='rfm-footer-col';const h=document.createElement('h3');h.textContent=title;el.append(h);items.forEach(([label,url])=>{const a=document.createElement('a');a.textContent=label;a.href=url;el.append(a)});inner.append(el);return el;}
   col('Explora',[['Inicio',links[0][4]],['Live',links[1][4]],['On-Air',links[2][4]],['Contacto',links[3][4]],['Sobre nosotros','https://about.mygochez.com/']]);
   col('Conecta',socials);
