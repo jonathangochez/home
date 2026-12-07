@@ -26,7 +26,7 @@ body{background-color:var(--rfm-night)!important;color:var(--rfm-cream)}
 .rfm-emblem-latino{position:absolute;left:50%;top:61%;transform:translateX(-50%);color:var(--rfm-cream);font:700 9px/1 Arial,sans-serif;letter-spacing:.35em;text-shadow:0 1px 4px #000}
 .rfm-footer-caption{margin-top:8px;color:#8ea5a8;font-size:9px;letter-spacing:.24em;text-transform:uppercase}
 .rfm-footer-col h3{margin:0 0 14px;color:var(--rfm-cream);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
-.rfm-footer-col a,.rfm-footer-col button{display:block;margin:9px 0;color:#9db0b0;text-decoration:none;font:500 13px/1.4 inherit;background:none;border:0;padding:0;cursor:pointer}
+.rfm-footer-col a,.rfm-footer-col button{display:block;margin:9px 0;color:#9db0b0;text-decoration:none;font-family:inherit;font-size:13px;font-weight:500;line-height:1.4;background:none;border:0;padding:0;cursor:pointer}
 .rfm-footer-col a:hover,.rfm-footer-col button:hover{color:var(--rfm-turquoise)}
 .rfm-footer-lang{display:flex;gap:8px;flex-wrap:wrap}
 .rfm-footer-lang button{display:inline-block;padding:7px 10px;border:1px solid var(--rfm-line);border-radius:999px}
