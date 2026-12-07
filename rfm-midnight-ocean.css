@@ -99,3 +99,6 @@ h1 span,h2 span{color:#58d6cf!important;text-shadow:0 0 24px rgba(88,214,207,.12
 @media(prefers-reduced-motion:reduce){
  .rfm-footer-emblem-ring{bottom:-105px!important}
 }
+
+/* Give the footer emblem enough reveal area on desktop */
+@media(min-width:761px){.rfm-footer-identity{height:270px!important;min-height:270px!important}}
