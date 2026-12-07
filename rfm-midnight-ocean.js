@@ -33,7 +33,7 @@
   const legal=[['Términos de uso','https://terms.mygochez.com/'],['Privacidad','https://privacy.mygochez.com/'],['Cookies','https://cookies.mygochez.com/'],['Derechos de autor','https://copyright.mygochez.com/']];
   inner.innerHTML='';
   const identity=document.createElement('div');identity.className='rfm-footer-identity';
-  identity.innerHTML='<div class="rfm-footer-brand-copy"><div class="rfm-footer-eyebrow"><span class="rfm-footer-live-dot"></span> RHYTHM FM LATINO <span class="rfm-footer-eyebrow-line"></span> DIGITAL RADIO</div><h2>Siente la frecuencia.</h2><p>Tu ritmo. Tu mundo. Tu radio.</p><div class="rfm-footer-wave" aria-hidden="true"></div></div><img class="rfm-footer-watermark" src="assets/rfm-logo.png" alt="" aria-hidden="true" loading="lazy">';
+  identity.innerHTML='<img class="rfm-footer-watermark" src="assets/rfm-logo.png" alt="Rhythm FM Latino" aria-hidden="true" loading="lazy">';
   inner.append(identity);
   if('IntersectionObserver' in window){const footerObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){identity.classList.add('is-visible');footerObserver.disconnect();}});},{threshold:.08,rootMargin:'0px 0px -8% 0px'});footerObserver.observe(identity);}else{identity.classList.add('is-visible');}
   function col(title,items){const el=document.createElement('div');el.className='rfm-footer-col';const h=document.createElement('h3');h.textContent=title;el.append(h);items.forEach(([label,url])=>{const a=document.createElement('a');a.textContent=label;a.href=url;el.append(a)});inner.append(el);return el;}
