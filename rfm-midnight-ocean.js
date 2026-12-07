@@ -44,7 +44,7 @@
   const controls=document.createElement('div');controls.className='rfm-footer-lang';
   const current=(window.rfmGetLanguage?window.rfmGetLanguage():(localStorage.getItem('rfm_lang')||'es'));
   [['es','ES'],['en','EN'],['pt','PT']].forEach(([code,label])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',String(current===code));b.addEventListener('click',()=>{localStorage.setItem('rfm_lang',code);if(window.rfmApplyPageLanguage)window.rfmApplyPageLanguage(code);window.dispatchEvent(new CustomEvent('rfm:languagechange',{detail:{lang:code}}));controls.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const labelEl=document.querySelector('.rfm-lang-current');if(labelEl)labelEl.textContent=code==='es'?'Español':code==='en'?'English':'Português';});controls.append(b)});
-  langCol.append(controls);const footerMeta=document.createElement('div');footerMeta.className='rfm-footer-meta';footerMeta.innerHTML='<span>© '+new Date().getFullYear()+' RhythmFM Latino™ · Una radio de myGochez Network International™.</span><span>Hecho para escuchar, descubrir y conectar.</span>';langCol.append(footerMeta);inner.append(langCol);
+  langCol.append(controls);const footerMeta=document.createElement('div');footerMeta.className='rfm-footer-meta';footerMeta.innerHTML='<span data-rfm-footer-copy>© '+new Date().getFullYear()+' RhythmFM Latino™ · Una radio de myGochez Network International™.</span><span data-rfm-footer-tagline>Hecho para escuchar, descubrir y conectar.</span>';langCol.append(footerMeta);inner.append(langCol);
   
   const emblem=identity.querySelector('.rfm-emblem');
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
@@ -57,6 +57,15 @@
   const labels={es:['Inicio','Live','On-Air','Contacto'],en:['Home','Live','On-Air','Contact'],pt:['Início','Live','On-Air','Contato']}[lang]||['Inicio','Live','On-Air','Contacto'];
   const nav=document.querySelector('.rfm-main-nav');
   if(nav)Array.from(nav.querySelectorAll('a')).forEach((a,i)=>{const span=a.querySelector('span:last-child');if(span&&labels[i])span.textContent=labels[i]});
+  const footerCopy=document.querySelector('[data-rfm-footer-copy]');
+  const footerTagline=document.querySelector('[data-rfm-footer-tagline]');
+  const year=new Date().getFullYear();
+  const footerText={
+   es:['© '+year+' RhythmFM Latino™ · Una radio de myGochez Network International™.','Hecho para escuchar, descubrir y conectar.'],
+   en:['© '+year+' RhythmFM Latino™ · A radio station by myGochez Network International™.','Made to listen, discover, and connect.'],
+   pt:['© '+year+' RhythmFM Latino™ · Uma rádio da myGochez Network International™.','Feita para ouvir, descobrir e conectar.']
+  }[lang]||null;
+  if(footerText&&footerCopy&&footerTagline){footerCopy.textContent=footerText[0];footerTagline.textContent=footerText[1];}
  }
  addEventListener('rfm:languagechange',e=>applyLang(e.detail?.lang||'es'));
  function init(){
