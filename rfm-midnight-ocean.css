@@ -79,3 +79,23 @@ h1 span,h2 span{color:#58d6cf!important;text-shadow:0 0 24px rgba(88,214,207,.12
 @media(prefers-reduced-motion:reduce){
  .rfm-footer-emblem-ring{transition:none;opacity:1;bottom:-175px;transform:translateX(-50%)}
 }
+
+ 
+/* Footer refinement — reveal more of the circular emblem; align legal copy with language */
+.rfm-footer-emblem-ring{width:clamp(320px,27vw,380px)!important;height:clamp(320px,27vw,380px)!important;bottom:-265px!important}
+.rfm-footer-identity.is-visible .rfm-footer-emblem-ring{bottom:-105px!important}
+.rfm-footer-meta{position:static!important;right:auto!important;top:auto!important;width:auto!important;max-width:none!important;transform:none!important;display:flex;flex-direction:column;gap:8px;margin-top:30px;padding:14px 0 0;border-top:1px solid rgba(184,197,202,.32);color:#71888d;font-size:10px;line-height:1.6;text-align:left;letter-spacing:.01em}
+.rfm-footer-meta span:last-child{color:#87999e}
+@media(max-width:760px){
+ .rfm-footer-emblem-ring{width:300px!important;height:300px!important;left:29%!important;bottom:-225px!important}
+ .rfm-footer-identity.is-visible .rfm-footer-emblem-ring{bottom:-100px!important}
+ .rfm-footer-meta{margin-top:24px;font-size:9px}
+}
+@media(max-width:420px){
+ .rfm-footer-emblem-ring{width:260px!important;height:260px!important;left:27%!important;bottom:-200px!important}
+ .rfm-footer-identity.is-visible .rfm-footer-emblem-ring{bottom:-85px!important}
+ .rfm-footer-meta{margin-top:20px;font-size:8px;line-height:1.45}
+}
+@media(prefers-reduced-motion:reduce){
+ .rfm-footer-emblem-ring{bottom:-105px!important}
+}
