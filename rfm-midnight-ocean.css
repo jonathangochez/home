@@ -286,3 +286,31 @@ input:focus,textarea:focus,select:focus{border-color:#C6A875!important;box-shado
 .rfm-float-mini:before,.rfm-mini-ring{border-color:rgba(198,168,117,.5)!important}
 .rfm-onair-splash__dots span{background:#C6A875!important;box-shadow:none!important}
 @media(prefers-reduced-motion:reduce){.meter span,.live-dot,.liveDot2{animation:none!important}}
+
+/* LUXURY RADIO — Home editorial finish */
+.rfm-brand-copy small{font-size:9px!important;letter-spacing:.16em!important;color:#C6A875!important}
+.hero{position:relative!important;min-height:min(780px,calc(100vh - 82px))!important;background-image:linear-gradient(90deg,rgba(23,25,28,.96) 0%,rgba(23,25,28,.82) 43%,rgba(23,25,28,.28) 100%),linear-gradient(0deg,#17191C 0%,transparent 36%),url('assets/rfm-discman-neon.png')!important;background-size:cover!important;background-position:center!important}
+.hero-copy{max-width:660px!important;padding-top:clamp(54px,8vw,110px)!important;padding-bottom:clamp(54px,8vw,110px)!important}
+.hero h1{font-family:Georgia,'Times New Roman',serif!important;font-weight:500!important;letter-spacing:-.045em!important;line-height:.98!important;font-size:clamp(3.6rem,8vw,7.6rem)!important}
+.hero h1 span{color:#F1E9DA!important;text-shadow:none!important}
+.hero .eyebrow,.section-kicker{letter-spacing:.24em!important;font-size:10px!important;color:#C6A875!important}
+.hero-lead{max-width:540px!important;font-size:clamp(1rem,1.3vw,1.18rem)!important;line-height:1.85!important;color:#C5BDB1!important}
+.hero-tags span{border:1px solid rgba(220,207,184,.22)!important;background:rgba(241,233,218,.035)!important;color:#D6C8B1!important;letter-spacing:.14em!important}
+.hero-mini-stats{border-top:1px solid rgba(220,207,184,.22)!important}
+.hero-mini-stats strong{color:#C6A875!important}
+.ticker{background:#202125!important;border-block:1px solid rgba(220,207,184,.15)!important;color:#C6A875!important}
+.section-head h2,.genres h2,.feature-copy h2,.contact h2{font-family:Georgia,'Times New Roman',serif!important;font-weight:500!important;letter-spacing:-.035em!important}
+.section-head h2 span,.genres h2 span,.feature-copy h2 span,.contact h2 span{color:#F1E9DA!important;text-shadow:none!important}
+.schedule-grid article{background:linear-gradient(145deg,#252629,#1B1C1F)!important;transition:transform .25s ease,border-color .25s ease!important}
+.schedule-grid article:hover{transform:translateY(-5px)!important;border-color:rgba(198,168,117,.48)!important}
+.schedule-grid article h3{font-family:Georgia,serif!important;font-weight:500!important;color:#F1E9DA!important}
+.schedule-grid article i{color:rgba(198,168,117,.22)!important}
+.genre{background:linear-gradient(145deg,#29292B,#1C1D20)!important;box-shadow:inset 0 1px rgba(241,233,218,.04)!important}
+.genre strong{font-family:Georgia,serif!important;font-weight:500!important;color:#F1E9DA!important}
+.genre small{color:#C6A875!important;letter-spacing:.2em!important}
+.feature-band{background:linear-gradient(120deg,#242528,#1A1B1E)!important}
+.discman-art img{filter:grayscale(.7) sepia(.18) contrast(1.05)!important;opacity:.88!important}
+.contact-card{background:linear-gradient(145deg,#28282A,#1B1C1F)!important}
+.contact-card-head{color:#C6A875!important}
+footer{background:#141518!important}
+@media(max-width:760px){.hero{min-height:auto!important;background-position:62% center!important}.hero-copy{padding-top:60px!important;padding-bottom:56px!important}}
