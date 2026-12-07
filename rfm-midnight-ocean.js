@@ -24,6 +24,7 @@
  function addFooter(){
   const old=document.querySelector('footer'); if(!old)return;
   old.classList.add('rfm-footer');
+  old.replaceChildren();
   let inner=old.querySelector('.rfm-footer-inner');
   if(!inner){inner=document.createElement('div');inner.className='rfm-footer-inner';old.prepend(inner);}
   const existingLang=document.querySelector('.rfm-lang');
