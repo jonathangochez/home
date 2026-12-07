@@ -101,3 +101,11 @@ Las cuatro ramas están por delante de `main`; la comparación reportó 7 commit
 - Las respuestas no exitosas y errores de red permanecen en el formulario y muestran un mensaje localizado; no redirigen a la página de éxito.
 - La nueva `gracias.html` conserva la estructura de navegación, hoja de estilos, reproductor flotante y capa Midnight Ocean compartida; el contenido de confirmación ofrece español, inglés y portugués.
 - No se envió un mensaje real durante esta revisión para evitar generar un correo de prueba ni activar una notificación real. La verificación realizada es estática, no una prueba end-to-end en producción.
+
+
+## QA adicional — navegación del reproductor (2026-12-07)
+- Revisión estática detectó que el botón “Abrir On-Air” del reproductor usaba la ruta relativa `on-air.html`.
+- Desde páginas alojadas en subdominios distintos, esa ruta podía abrir una página inexistente dentro del subdominio actual.
+- Se cambió el destino a `https://radio.mygochez.com/` en `rfm-floating-player.js` de los cuatro repositorios: `home`, `rhythmfm-about`, `rhythmfm-contacto` y `rhythmfm-nowplaying`, todos en `redesign/midnight-ocean`.
+- No se alteró la selección de emisoras, reproducción, volumen ni consulta de metadata.
+- Pendiente: validar en navegador desde cada subdominio que el botón abre el destino canónico y que el reproductor sigue funcionando.
