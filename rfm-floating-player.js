@@ -146,7 +146,7 @@
     refreshBtn.addEventListener('click',fetchNP);
     collapseBtn.addEventListener('click',()=>setCollapsed(true));
     miniBtn.addEventListener('click',()=>setCollapsed(false));
-    openBtn.addEventListener('click',()=>location.href='on-air.html');
+    openBtn.addEventListener('click',()=>location.href='https://radio.mygochez.com/');
     vol.value=localStorage.getItem('rfm_vol')||'80';
     vol.addEventListener('input',()=>{audio.volume=Number(vol.value)/100;localStorage.setItem('rfm_vol',vol.value);});
     audio.volume=Number(vol.value)/100;
