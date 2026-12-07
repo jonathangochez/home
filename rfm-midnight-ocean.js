@@ -33,7 +33,7 @@
   const legal=[['Términos de uso','https://terms.mygochez.com/'],['Privacidad','https://privacy.mygochez.com/'],['Cookies','https://cookies.mygochez.com/'],['Derechos de autor','https://copyright.mygochez.com/']];
   inner.innerHTML='';
   const identity=document.createElement('div');identity.className='rfm-footer-identity';
-  identity.innerHTML='<div class="rfm-emblem" aria-label="Emblema Rhythm FM Latino"><span class="rfm-emblem-ring"></span><span class="rfm-emblem-cube"></span><strong class="rfm-emblem-word">Rhythm FM</strong><span class="rfm-emblem-latino">LATINO</span></div><div class="rfm-footer-caption">Tu ritmo, tu radio</div>';
+  identity.innerHTML='<img class="rfm-footer-logo" src="assets/rfm-logo.png" alt="Rhythm FM Latino" loading="lazy"><div class="rfm-footer-caption">Tu ritmo, tu radio</div>';
   inner.append(identity);
   function col(title,items){const el=document.createElement('div');el.className='rfm-footer-col';const h=document.createElement('h3');h.textContent=title;el.append(h);items.forEach(([label,url])=>{const a=document.createElement('a');a.textContent=label;a.href=url;el.append(a)});inner.append(el);return el;}
   col('Explora',[['Inicio',links[0][4]],['Live',links[1][4]],['On-Air',links[2][4]],['Contacto',links[3][4]],['Sobre nosotros','https://about.mygochez.com/']]);
