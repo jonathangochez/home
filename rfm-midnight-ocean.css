@@ -314,3 +314,23 @@ input:focus,textarea:focus,select:focus{border-color:#C6A875!important;box-shado
 .contact-card-head{color:#C6A875!important}
 footer{background:#141518!important}
 @media(max-width:760px){.hero{min-height:auto!important;background-position:62% center!important}.hero-copy{padding-top:60px!important;padding-bottom:56px!important}}
+
+/* LUXURY RADIO — Home: remove legacy neon/Discman language and imagery */
+.hero{
+ background-image:radial-gradient(ellipse at 78% 28%,rgba(198,168,117,.09),transparent 34%),linear-gradient(110deg,#17191C 0%,#202125 56%,#17191C 100%)!important;
+}
+.hero:after{background:linear-gradient(180deg,transparent,#17191C)!important}
+.feature-band{position:relative;overflow:hidden;background:linear-gradient(115deg,#202125 0%,#29292B 58%,#191A1D 100%)!important}
+.feature-band:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 78% 48%,rgba(198,168,117,.11),transparent 42%);z-index:0}
+.feature-copy,.broadcast-art{position:relative;z-index:1}
+.broadcast-art{width:min(100%,510px);min-height:300px;margin:auto;padding:26px 30px;border:1px solid rgba(220,207,184,.25);border-radius:10px;background:linear-gradient(145deg,#303034,#191A1D);box-shadow:0 28px 70px rgba(0,0,0,.38),inset 0 1px rgba(241,233,218,.07);display:flex;flex-direction:column;justify-content:space-between;transform:perspective(900px) rotateY(-5deg)}
+.broadcast-art__top,.broadcast-art__base{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#B8B0A4;font:600 9px/1.4 Arial,sans-serif;letter-spacing:.2em}
+.broadcast-art__top span:first-child{font:italic 28px Georgia,serif;color:#F1E9DA;letter-spacing:.02em}
+.broadcast-art__screen{min-height:174px;padding:20px;border:1px solid rgba(198,168,117,.25);background:linear-gradient(145deg,rgba(0,0,0,.32),rgba(241,233,218,.025));display:flex;flex-direction:column;justify-content:space-between}
+.broadcast-art__live{font:700 10px Arial,sans-serif;letter-spacing:.18em;color:#C6A875}
+.broadcast-art__live i{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#C6A875;box-shadow:0 0 9px rgba(198,168,117,.35)}
+.broadcast-art__wave{height:74px;display:flex;align-items:center;justify-content:center;gap:5px}
+.broadcast-art__wave b{display:block;width:5px;height:var(--h,32%);border-radius:5px;background:linear-gradient(180deg,#F1E9DA,#C6A875);opacity:.88}
+.broadcast-art__wave b:nth-child(3n){--h:76%}.broadcast-art__wave b:nth-child(4n){--h:94%}.broadcast-art__wave b:nth-child(5n){--h:48%}.broadcast-art__wave b:nth-child(7n){--h:62%}.broadcast-art__frequency{font:500 9px Arial,sans-serif;letter-spacing:.3em;text-align:center;color:#B8B0A4}
+.broadcast-art__base{padding-top:14px;border-top:1px solid rgba(220,207,184,.15);color:#C6A875}
+@media(max-width:760px){.broadcast-art{min-height:250px;padding:20px;transform:none}.broadcast-art__screen{min-height:145px}.broadcast-art__wave{height:58px}}
