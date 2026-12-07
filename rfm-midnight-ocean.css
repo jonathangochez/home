@@ -44,7 +44,7 @@ h1 span,h2 span{color:#58d6cf!important;text-shadow:0 0 24px rgba(88,214,207,.12
 .section-kicker,.eyebrow,.time{color:#75d6cf!important}
 .ticker,.schedule-grid article,.genre,.contact-card,.panel,.card{border-color:rgba(184,197,202,.18)!important}
 
-.rfm-footer-logo{display:block;width:min(100%,142px);height:142px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 10px 22px rgba(0,0,0,.38));}
+.rfm-footer-logo{display:block;width:min(100%,142px);height:142px;object-fit:contain;border-radius:50%;;filter:grayscale(1) saturate(0) contrast(1.08) drop-shadow(0 10px 22px rgba(0,0,0,.38));}
 
 
 /* RFM footer signature reveal — horizontal silver lines */
@@ -53,9 +53,9 @@ h1 span,h2 span{color:#58d6cf!important;text-shadow:0 0 24px rgba(88,214,207,.12
 .rfm-footer-identity:after{background:linear-gradient(90deg,rgba(184,197,202,.72),transparent);transform-origin:right}
 .rfm-footer-identity:before{transform-origin:left}
 .rfm-footer-logo-wrap{display:flex;flex:0 0 auto;align-items:center;flex-direction:column;opacity:0;clip-path:inset(0 100% 0 0);transform:translateX(-18px);transition:clip-path 1.35s cubic-bezier(.2,.7,.2,1),opacity .65s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
-.rfm-footer-logo{display:block;width:clamp(112px,13vw,154px);height:clamp(112px,13vw,154px);object-fit:contain;filter:drop-shadow(0 10px 22px rgba(0,0,0,.38))}
+.rfm-footer-logo{display:block;width:clamp(112px,13vw,154px);height:clamp(112px,13vw,154px);object-fit:contain;;filter:grayscale(1) saturate(0) contrast(1.08) drop-shadow(0 10px 22px rgba(0,0,0,.38));}
 .rfm-footer-caption{margin-top:7px;color:#8ea5a8;font-size:9px;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
 .rfm-footer-identity.is-visible:before,.rfm-footer-identity.is-visible:after{transform:scaleX(1)}
 .rfm-footer-identity.is-visible .rfm-footer-logo-wrap{opacity:1;clip-path:inset(0 0 0 0);transform:translateX(0)}
-@media(max-width:560px){.rfm-footer-identity{min-height:160px;gap:12px}.rfm-footer-logo{width:104px;height:104px}.rfm-footer-caption{font-size:8px;letter-spacing:.16em}.rfm-footer-identity:before,.rfm-footer-identity:after{max-width:none}}
+@media(max-width:560px){.rfm-footer-identity{min-height:160px;gap:12px}.rfm-footer-logo{width:104px;height:104px;filter:grayscale(1) saturate(0) contrast(1.08) drop-shadow(0 10px 22px rgba(0,0,0,.38));}.rfm-footer-caption{font-size:8px;letter-spacing:.16em}.rfm-footer-identity:before,.rfm-footer-identity:after{max-width:none}}
 @media(prefers-reduced-motion:reduce){.rfm-footer-identity:before,.rfm-footer-identity:after,.rfm-footer-logo-wrap{transition:none;transform:none;opacity:1;clip-path:none}.rfm-footer-identity:before,.rfm-footer-identity:after{transform:scaleX(1)}}
