@@ -75,3 +75,20 @@ Las cuatro ramas están por delante de `main`; la comparación reportó 7 commit
 - Pruebas visuales reales en navegador (desktop y móvil), navegación, idioma, formulario/reCAPTCHA, reproducción y metadatos.
 - Revisión de rutas y recursos relativos en cada subdominio y ajuste fino de estilos heredados por página.
 - Revisar el comportamiento del footer en la página de confirmación del formulario y páginas legales secundarias.
+
+## Segunda etapa — revisión estática y correcciones
+
+- Revisados los cuatro archivos `index.html` y las referencias a CSS/JS de la capa Midnight Ocean.
+- Confirmada la presencia del reproductor flotante en los cuatro sitios; en Contacto también se conserva la carga de Google reCAPTCHA.
+- El JavaScript compartido se mantiene idéntico en los cuatro repositorios.
+- Corregidos los destinos legales del footer para reutilizar los subdominios que ya figuraban en el footer de On-Air: `terms.mygochez.com`, `privacy.mygochez.com`, `cookies.mygochez.com` y `copyright.mygochez.com`.
+- Corregido el destino de TikTok para respetar la URL que ya aparecía en el contenido original de Home.
+- Comparación GitHub: las ramas de rediseño están adelantadas respecto a `main` y no tienen commits por detrás. Home: 10 commits; About, Contacto y On-Air: 8 commits cada uno.
+- No se hizo merge ni despliegue.
+
+### QA todavía pendiente
+- Prueba visual real en navegador (desktop y móvil).
+- Prueba funcional de reproducción, cambio de emisora, metadata, controles, selector de idioma, formularios y reCAPTCHA.
+- Validación de la URL canónica de Live y del repositorio correspondiente.
+- Confirmar que las rutas legales y redes sociales abren las páginas oficiales esperadas.
+- Revisar páginas secundarias como la confirmación de Contacto y páginas legales para decidir si deben compartir el mismo footer.
