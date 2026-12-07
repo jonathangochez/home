@@ -107,3 +107,7 @@ h1 span,h2 span{color:#58d6cf!important;text-shadow:0 0 24px rgba(88,214,207,.12
 /* Footer final polish — centered emblem and reversible scroll reveal */
 @media(min-width:761px){.rfm-footer-emblem-ring{left:42%!important}}
 @media(max-width:760px){.rfm-footer-emblem-ring{left:50%!important}}
+
+/* Final alignment: center the emblem within the footer identity area */
+.rfm-footer-emblem-ring{left:50%!important}
+@media(max-width:760px){.rfm-footer-emblem-ring{left:50%!important}}
