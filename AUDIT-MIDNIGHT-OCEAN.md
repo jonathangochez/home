@@ -92,3 +92,12 @@ Las cuatro ramas están por delante de `main`; la comparación reportó 7 commit
 - Validación de la URL canónica de Live y del repositorio correspondiente.
 - Confirmar que las rutas legales y redes sociales abren las páginas oficiales esperadas.
 - Revisar páginas secundarias como la confirmación de Contacto y páginas legales para decidir si deben compartir el mismo footer.
+
+## Flujo de confirmación de Contacto — verificación de código
+
+- Revisado el manejador `submitForm` de `rhythmfm-contacto/index.html`.
+- El formulario valida reCAPTCHA v3 antes de enviar y hace POST JSON al Worker `mygochez-mailer`.
+- Cuando el Worker devuelve una respuesta HTTP exitosa (`response.ok`), el navegador navega a `gracias.html` mediante una ruta relativa dentro del mismo subdominio.
+- Las respuestas no exitosas y errores de red permanecen en el formulario y muestran un mensaje localizado; no redirigen a la página de éxito.
+- La nueva `gracias.html` conserva la estructura de navegación, hoja de estilos, reproductor flotante y capa Midnight Ocean compartida; el contenido de confirmación ofrece español, inglés y portugués.
+- No se envió un mensaje real durante esta revisión para evitar generar un correo de prueba ni activar una notificación real. La verificación realizada es estática, no una prueba end-to-end en producción.
