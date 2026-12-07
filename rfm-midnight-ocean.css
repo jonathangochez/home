@@ -43,3 +43,5 @@ h1 span,h2 span{color:#58d6cf!important;text-shadow:0 0 24px rgba(88,214,207,.12
 .btn-ghost{border-color:rgba(184,197,202,.35)!important;color:#f0e6cc!important}
 .section-kicker,.eyebrow,.time{color:#75d6cf!important}
 .ticker,.schedule-grid article,.genre,.contact-card,.panel,.card{border-color:rgba(184,197,202,.18)!important}
+
+.rfm-footer-logo{display:block;width:min(100%,142px);height:142px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 10px 22px rgba(0,0,0,.38));}
