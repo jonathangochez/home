@@ -334,3 +334,13 @@ footer{background:#141518!important}
 .broadcast-art__wave b:nth-child(3n){--h:76%}.broadcast-art__wave b:nth-child(4n){--h:94%}.broadcast-art__wave b:nth-child(5n){--h:48%}.broadcast-art__wave b:nth-child(7n){--h:62%}.broadcast-art__frequency{font:500 9px Arial,sans-serif;letter-spacing:.3em;text-align:center;color:#B8B0A4}
 .broadcast-art__base{padding-top:14px;border-top:1px solid rgba(220,207,184,.15);color:#C6A875}
 @media(max-width:760px){.broadcast-art{min-height:250px;padding:20px;transform:none}.broadcast-art__screen{min-height:145px}.broadcast-art__wave{height:58px}}
+
+/* LUXURY RADIO — final brand signature and aligned Home metrics */
+.rfm-brand-copy small{font-size:9px!important;letter-spacing:.22em!important;color:#C6A875!important;font-style:italic!important}
+.hero-mini-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:start!important;gap:clamp(16px,3vw,38px)!important;width:100%!important;padding-top:15px!important;border-top:1px solid rgba(220,207,184,.22)!important}
+.hero-mini-stats>div{min-width:0!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:5px!important;text-align:left!important}
+.hero-mini-stats strong{display:block!important;min-height:1.25em!important;line-height:1.15!important;white-space:nowrap!important;letter-spacing:.015em!important}
+.hero-mini-stats span{display:block!important;line-height:1.45!important;white-space:normal!important;text-align:left!important;max-width:100%!important}
+.rfm-footer-watermark{filter:none!important;mix-blend-mode:normal!important;opacity:1!important;isolation:isolate!important}
+.rfm-footer-emblem-ring{background:transparent!important}
+@media(max-width:520px){.hero-mini-stats{gap:12px!important}.hero-mini-stats strong{font-size:clamp(14px,4vw,18px)!important}.hero-mini-stats span{font-size:10px!important}}
