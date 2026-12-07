@@ -56,3 +56,22 @@ Footer: emblema RFM de inspiración retro, marco circular abierto/cortado, cubo 
 3. Aplicar la identidad Midnight Ocean por página sin eliminar contenido o comportamiento existente.
 4. Auditar enlaces, recursos, formularios, traducciones y reproducción.
 5. Ejecutar pruebas responsive y de regresión antes de preparar PRs.
+
+
+## Estado de implementación — primera iteración
+
+Se integró en los cuatro repositorios disponibles:
+- Hoja `rfm-midnight-ocean.css` con tokens y overrides de identidad Midnight Ocean.
+- Script `rfm-midnight-ocean.js` que normaliza la navegación a Inicio | Live | On-Air | Contacto, mueve idioma al footer, crea columnas de navegación/redes/legales y un emblema RFM con parallax sutil y soporte de movimiento reducido.
+- Inclusión de los nuevos recursos en cada `index.html`.
+
+La navegación del footer incluye About, redes sociales e información legal. Se conservan los scripts existentes de streaming, formulario, traducciones y Now Playing; no se reescribieron los endpoints ni la lista de emisoras.
+
+### Validación de rama
+Las cuatro ramas están por delante de `main`; la comparación reportó 7 commits en Home (incluye esta auditoría) y 6 commits en cada uno de los otros repositorios. No se creó PR ni se hizo merge/despliegue.
+
+### Pendientes antes de considerar terminado
+- Identificar el repositorio real de Live / RFM TV; no apareció en la lista de repositorios conectados.
+- Pruebas visuales reales en navegador (desktop y móvil), navegación, idioma, formulario/reCAPTCHA, reproducción y metadatos.
+- Revisión de rutas y recursos relativos en cada subdominio y ajuste fino de estilos heredados por página.
+- Revisar el comportamiento del footer en la página de confirmación del formulario y páginas legales secundarias.
