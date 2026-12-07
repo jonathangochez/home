@@ -109,3 +109,14 @@ Las cuatro ramas están por delante de `main`; la comparación reportó 7 commit
 - Se cambió el destino a `https://radio.mygochez.com/` en `rfm-floating-player.js` de los cuatro repositorios: `home`, `rhythmfm-about`, `rhythmfm-contacto` y `rhythmfm-nowplaying`, todos en `redesign/midnight-ocean`.
 - No se alteró la selección de emisoras, reproducción, volumen ni consulta de metadata.
 - Pendiente: validar en navegador desde cada subdominio que el botón abre el destino canónico y que el reproductor sigue funcionando.
+
+
+## Footer — emblema circular RFM y alineación (2026-12-07)
+- Se reemplazaron las reglas CSS acumuladas de intentos anteriores por un único bloque de footer para evitar conflictos de cascada.
+- El emblema original `assets/rfm-logo.png` queda dentro de un círculo con borde gris, alineado hacia la izquierda y parcialmente recortado por la línea inferior del footer.
+- La imagen usa escala de grises y `mix-blend-mode:multiply` para integrar visualmente su fondo claro con Midnight Ocean; el archivo PNG original no se modificó.
+- El copyright y la frase institucional se movieron al lado derecho del área del emblema y se alinearon verticalmente con una regla superior.
+- La clase `is-visible` ahora se activa y desactiva con IntersectionObserver, permitiendo entrada al bajar y salida al subir.
+- Cambios aplicados a Home, About, Contacto y On-Air en `redesign/midnight-ocean`.
+- Pendiente: revisión visual en los cuatro previews y, si el fondo claro del PNG aún produce halo, preparar un recurso PNG/SVG con transparencia real.
+- No se modificó `main`, no hubo merge ni despliegue a producción.
