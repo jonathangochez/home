@@ -375,3 +375,14 @@ footer{background:#141518!important}
 @media(max-width:900px){.hero{min-height:760px!important}.hero-copy{width:100%;max-width:680px!important}.hero-visual{right:2%;top:54%;width:46vw;opacity:.27}.hero-copy{z-index:3}.hero-visual__caption{display:none}}
 @media(max-width:600px){.hero{min-height:760px!important;align-items:flex-start!important;padding-top:90px!important}.hero-copy{width:100%!important}.hero-visual{width:76vw;right:-14%;top:66%;opacity:.16}.hero-copy:before{height:180px}}
 @media(prefers-reduced-motion:reduce){.hero-orbit,.hero-record,.hero-visual__signal i,.broadcast-art__vinyl,.broadcast-art__wave b{animation:none!important}}
+
+
+/* Luxury RFM Originals: rotating brand mark with audio-inspired rings */
+.broadcast-art__vinyl{display:none!important}
+.broadcast-art__emblem{position:absolute;right:7%;top:50%;width:128px;height:128px;transform:translateY(-50%);display:grid;place-items:center}
+.broadcast-art__emblem img{position:relative;z-index:2;width:66px;height:66px;object-fit:contain;border-radius:50%;border:1px solid rgba(241,233,218,.45);box-shadow:0 8px 28px rgba(0,0,0,.48);animation:rfmLogoTurn 18s linear infinite}
+.emblem-ring{position:absolute;inset:4px;border:1px solid rgba(198,168,117,.48);border-radius:50%;animation:rfmRingPulse 3.2s ease-out infinite}
+.emblem-ring--b{inset:-10px;opacity:.55;animation-delay:1.6s}
+@keyframes rfmLogoTurn{to{transform:rotate(360deg)}}
+@keyframes rfmRingPulse{0%{transform:scale(.72);opacity:.12}45%{opacity:.65}100%{transform:scale(1.12);opacity:0}}
+@media(max-width:600px){.broadcast-art__emblem{width:94px;height:94px}.broadcast-art__emblem img{width:52px;height:52px}}
