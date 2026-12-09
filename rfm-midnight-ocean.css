@@ -477,3 +477,22 @@ footer{background:#141518!important}
 @media(max-width:850px){.rfm-header-inner{flex-wrap:wrap!important;justify-content:space-between!important;padding:5px 0}.rfm-main-nav{order:3;width:100%;justify-content:space-between!important;overflow-x:auto!important}.rfm-main-nav>a{flex:1 0 auto;padding-inline:clamp(8px,2vw,18px)!important}.rfm-lang{margin-left:auto}}
 @media(max-width:520px){.rfm-global-header{padding:7px 10px!important}.rfm-header-inner{gap:8px!important}.rfm-brand{min-width:0!important}.rfm-brand img{width:38px!important;height:38px!important}.rfm-brand-copy strong{font-size:13px!important}.rfm-brand-copy small{font-size:9px!important}.rfm-main-nav{gap:2px!important;padding:4px!important}.rfm-main-nav>a{min-height:42px!important;gap:5px!important;padding-inline:9px!important;font-size:11px!important}.rfm-nav-icon{width:16px;height:16px;flex-basis:16px}.rfm-lang-btn{min-width:62px!important;min-height:40px!important;padding:0 10px!important;font-size:12px!important}}
 @media(prefers-reduced-motion:reduce){.rfm-main-nav>a,.rfm-nav-icon{transition:none!important}}
+
+/* HEADER ALIGNMENT — nav centered to viewport, language selector docked right */
+@media(min-width:851px){
+ .rfm-header-inner{position:relative!important;display:flex!important;justify-content:space-between!important}
+ .rfm-brand{margin-right:auto!important}
+ .rfm-main-nav{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;margin:0!important;flex:0 0 auto!important}
+ .rfm-lang{margin-left:auto!important;z-index:2!important}
+}
+.rfm-lang-btn{min-width:76px!important;padding:0 15px!important;letter-spacing:.08em!important}
+.rfm-lang-menu{position:absolute!important;right:0!important;top:calc(100% + 10px)!important;min-width:148px!important;padding:7px!important;border-radius:16px!important;box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.10)!important;display:none!important;z-index:10020!important}
+.rfm-lang.open .rfm-lang-menu{display:block!important;animation:rfmLangDrop .18s ease-out both}
+.rfm-lang-menu button{display:block!important;width:100%!important;padding:10px 12px!important;border-radius:10px!important;text-align:left!important;font-size:13px!important;cursor:pointer!important}
+@keyframes rfmLangDrop{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){
+ .rfm-header-inner{position:relative!important}
+ .rfm-main-nav{position:static!important;left:auto!important;top:auto!important;transform:none!important;margin:0!important;order:3!important;width:100%!important}
+ .rfm-lang{margin-left:auto!important}
+}
+@media(prefers-reduced-motion:reduce){.rfm-lang.open .rfm-lang-menu{animation:none!important}}
