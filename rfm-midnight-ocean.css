@@ -496,3 +496,32 @@ footer{background:#141518!important}
  .rfm-lang{margin-left:auto!important}
 }
 @media(prefers-reduced-motion:reduce){.rfm-lang.open .rfm-lang-menu{animation:none!important}}
+
+/* LANGUAGE DROPDOWN — visible Liquid Glass panel and robust hover/focus fallback */
+.rfm-global-header,.rfm-header-inner,.rfm-lang{overflow:visible!important}
+.rfm-lang{z-index:10030!important}
+.rfm-lang-menu{
+ position:absolute!important;right:0!important;top:calc(100% + 10px)!important;
+ min-width:166px!important;padding:7px!important;margin:0!important;
+ border:1px solid rgba(241,233,218,.24)!important;border-radius:16px!important;
+ background:rgba(31,31,32,.91)!important;
+ box-shadow:0 18px 42px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.12)!important;
+ -webkit-backdrop-filter:blur(28px) saturate(155%)!important;backdrop-filter:blur(28px) saturate(155%)!important;
+ display:none!important;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-5px);
+ transition:opacity .18s ease,transform .18s ease,visibility .18s ease!important;z-index:10031!important
+}
+.rfm-lang.open .rfm-lang-menu,.rfm-lang:hover .rfm-lang-menu,.rfm-lang:focus-within .rfm-lang-menu{
+ display:block!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translateY(0)!important
+}
+.rfm-lang-menu button{
+ display:flex!important;align-items:center!important;width:100%!important;min-height:40px!important;
+ padding:9px 12px!important;border:0!important;border-radius:10px!important;background:transparent!important;
+ color:#F1E9DA!important;text-align:left!important;font-size:13px!important;font-weight:600!important;cursor:pointer!important
+}
+.rfm-lang-menu button:hover,.rfm-lang-menu button:focus-visible{background:rgba(198,168,117,.20)!important;color:#FFF8E9!important;outline:none!important}
+.rfm-lang-menu button[data-rfm-lang="es"]::before{content:"ES";margin-right:11px;color:#C6A875;font-size:10px;letter-spacing:.1em}
+.rfm-lang-menu button[data-rfm-lang="en"]::before{content:"EN";margin-right:11px;color:#C6A875;font-size:10px;letter-spacing:.1em}
+.rfm-lang-menu button[data-rfm-lang="pt"]::before{content:"PT";margin-right:11px;color:#C6A875;font-size:10px;letter-spacing:.1em}
+.rfm-lang.open .rfm-lang-btn,.rfm-lang:hover .rfm-lang-btn{background:rgba(255,255,255,.10)!important;border-color:rgba(241,233,218,.30)!important}
+@media(max-width:850px){.rfm-lang-menu{top:calc(100% + 7px)!important}}
+@media(prefers-reduced-motion:reduce){.rfm-lang-menu{transition:none!important}}
