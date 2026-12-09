@@ -451,3 +451,29 @@ footer{background:#141518!important}
  .rfm-main-nav>a.active{background:linear-gradient(135deg,rgba(198,168,117,.17),rgba(255,255,255,.065))!important;border-color:rgba(198,168,117,.24)!important}
 }
 @media(prefers-reduced-motion:reduce){.rfm-main-nav>a{transition:none!important}}
+
+/* LUXURY RADIO — icon-led Liquid Glass navigation, matching approved concept */
+.rfm-global-header{background:linear-gradient(180deg,rgba(17,17,18,.82),rgba(17,17,18,.58))!important;border-bottom:1px solid rgba(241,233,218,.16)!important;box-shadow:0 12px 36px rgba(0,0,0,.24)!important;backdrop-filter:blur(28px) saturate(150%)!important;-webkit-backdrop-filter:blur(28px) saturate(150%)!important}
+.rfm-header-inner{max-width:1880px!important;min-height:72px!important;gap:clamp(14px,2vw,34px)!important}
+.rfm-brand{min-width:240px!important;flex:0 0 auto}
+.rfm-brand img{border:1px solid rgba(241,233,218,.24)!important;box-shadow:0 4px 22px rgba(0,0,0,.32)!important}
+.rfm-brand-copy strong{color:#F1E9DA!important;font-weight:750!important;letter-spacing:0!important}
+.rfm-brand-copy small{color:#C6A875!important;letter-spacing:.16em!important}
+.rfm-main-nav{margin-inline:auto!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;padding:5px!important;border:1px solid rgba(241,233,218,.19)!important;border-radius:999px!important;background:rgba(22,22,23,.34)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 10px 28px rgba(0,0,0,.16)!important;backdrop-filter:blur(24px) saturate(160%)!important;-webkit-backdrop-filter:blur(24px) saturate(160%)!important}
+.rfm-main-nav>a{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;min-height:46px!important;padding:0 clamp(15px,2vw,28px)!important;border:1px solid transparent!important;border-radius:999px!important;background:transparent!important;color:#F1E9DA!important;font-size:14px!important;font-weight:600!important;letter-spacing:0!important;text-decoration:none!important;white-space:nowrap!important;box-shadow:none!important;transform:none!important;transition:background .28s ease,border-color .28s ease,box-shadow .28s ease,color .28s ease,transform .28s ease!important}
+.rfm-nav-icon{width:20px;height:20px;flex:0 0 20px;opacity:.92;transition:transform .28s ease,opacity .28s ease}
+.rfm-main-nav>a.active:not(:hover),.rfm-main-nav>a:hover,.rfm-main-nav>a:focus-visible{background:linear-gradient(135deg,rgba(198,168,117,.32),rgba(198,168,117,.16))!important;border-color:rgba(198,168,117,.27)!important;color:#FFF8E9!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.19),0 8px 22px rgba(0,0,0,.2)!important}
+.rfm-main-nav>a:hover .rfm-nav-icon{transform:translateY(-1px) scale(1.06);opacity:1}
+.rfm-main-nav>a:focus-visible{outline:2px solid rgba(198,168,117,.65)!important;outline-offset:3px}
+.rfm-dot{display:none!important}
+.rfm-lang{position:relative!important;flex:0 0 auto!important}
+.rfm-lang-btn{min-width:86px!important;min-height:46px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;padding:0 18px!important;border:1px solid rgba(241,233,218,.20)!important;border-radius:999px!important;background:rgba(255,255,255,.045)!important;color:#F1E9DA!important;font-size:14px!important;font-weight:650!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important}
+.rfm-lang.open .rfm-lang-btn{background:rgba(255,255,255,.12)!important;border-color:rgba(241,233,218,.32)!important}
+.rfm-chevron{font-size:17px!important;margin:0!important;line-height:1!important}
+.rfm-lang-menu{background:rgba(30,30,31,.88)!important;border-color:rgba(241,233,218,.22)!important;backdrop-filter:blur(28px)!important;-webkit-backdrop-filter:blur(28px)!important}
+.rfm-lang-menu button{color:#F1E9DA!important}
+.rfm-lang-menu button:hover{background:rgba(198,168,117,.18)!important}
+@media(max-width:1050px){.rfm-header-inner{gap:12px!important}.rfm-brand{min-width:190px!important}.rfm-main-nav>a{padding-inline:15px!important;gap:7px!important}.rfm-nav-icon{width:18px;height:18px;flex-basis:18px}}
+@media(max-width:850px){.rfm-header-inner{flex-wrap:wrap!important;justify-content:space-between!important;padding:5px 0}.rfm-main-nav{order:3;width:100%;justify-content:space-between!important;overflow-x:auto!important}.rfm-main-nav>a{flex:1 0 auto;padding-inline:clamp(8px,2vw,18px)!important}.rfm-lang{margin-left:auto}}
+@media(max-width:520px){.rfm-global-header{padding:7px 10px!important}.rfm-header-inner{gap:8px!important}.rfm-brand{min-width:0!important}.rfm-brand img{width:38px!important;height:38px!important}.rfm-brand-copy strong{font-size:13px!important}.rfm-brand-copy small{font-size:9px!important}.rfm-main-nav{gap:2px!important;padding:4px!important}.rfm-main-nav>a{min-height:42px!important;gap:5px!important;padding-inline:9px!important;font-size:11px!important}.rfm-nav-icon{width:16px;height:16px;flex-basis:16px}.rfm-lang-btn{min-width:62px!important;min-height:40px!important;padding:0 10px!important;font-size:12px!important}}
+@media(prefers-reduced-motion:reduce){.rfm-main-nav>a,.rfm-nav-icon{transition:none!important}}
