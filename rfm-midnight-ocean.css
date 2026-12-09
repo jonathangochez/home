@@ -525,3 +525,65 @@ footer{background:#141518!important}
 .rfm-lang.open .rfm-lang-btn,.rfm-lang:hover .rfm-lang-btn{background:rgba(255,255,255,.10)!important;border-color:rgba(241,233,218,.30)!important}
 @media(max-width:850px){.rfm-lang-menu{top:calc(100% + 7px)!important}}
 @media(prefers-reduced-motion:reduce){.rfm-lang-menu{transition:none!important}}
+
+/* FINAL HEADER FIX — prevent old shared styles/scripts from hiding the approved icons and language menu */
+.rfm-global-header,.rfm-header-inner,.rfm-main-nav,.rfm-lang{overflow:visible!important}
+.rfm-global-header{z-index:10000!important}
+.rfm-header-inner{position:relative!important}
+.rfm-main-nav{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;margin:0!important;z-index:10010!important}
+.rfm-main-nav>a,.rfm-main-nav>a:link,.rfm-main-nav>a:visited{display:inline-flex!important;align-items:center!important;justify-content:center!important}
+.rfm-main-nav>a>.rfm-nav-icon,.rfm-main-nav>a>svg.rfm-nav-icon{
+ display:inline-block!important;visibility:visible!important;opacity:1!important;
+ width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;
+ flex:0 0 20px!important;overflow:visible!important;color:#F1E9DA!important;stroke:#F1E9DA!important;fill:none!important;
+}
+.rfm-nav-icon path,.rfm-nav-icon circle,.rfm-nav-icon rect{visibility:visible!important;stroke:currentColor!important;fill:none!important;stroke-width:1.8!important}
+.rfm-lang{position:relative!important;margin-left:auto!important;z-index:10040!important}
+.rfm-lang-menu{
+ position:absolute!important;right:0!important;top:calc(100% + 10px)!important;
+ min-width:166px!important;padding:7px!important;margin:0!important;
+ border:1px solid rgba(241,233,218,.24)!important;border-radius:16px!important;
+ background:rgba(31,31,32,.93)!important;
+ box-shadow:0 18px 42px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)!important;
+ -webkit-backdrop-filter:blur(28px) saturate(160%)!important;backdrop-filter:blur(28px) saturate(160%)!important;
+ display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;z-index:10050!important
+}
+.rfm-lang.open>.rfm-lang-menu,.rfm-lang:hover>.rfm-lang-menu,.rfm-lang:focus-within>.rfm-lang-menu{
+ display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important
+}
+.rfm-lang-menu button{display:flex!important;align-items:center!important;width:100%!important;min-height:40px!important;padding:9px 12px!important;border:0!important;border-radius:10px!important;background:transparent!important;color:#F1E9DA!important;text-align:left!important;font-size:13px!important;font-weight:600!important;cursor:pointer!important}
+.rfm-lang-menu button:hover,.rfm-lang-menu button:focus-visible{background:rgba(198,168,117,.20)!important;color:#FFF8E9!important;outline:none!important}
+.rfm-lang-menu button[data-rfm-lang="es"]::before{content:"ES";margin-right:11px;color:#C6A875;font-size:10px;letter-spacing:.1em}
+.rfm-lang-menu button[data-rfm-lang="en"]::before{content:"EN";margin-right:11px;color:#C6A875;font-size:10px;letter-spacing:.1em}
+.rfm-lang-menu button[data-rfm-lang="pt"]::before{content:"PT";margin-right:11px;color:#C6A875;font-size:10px;letter-spacing:.1em}
+@media(max-width:850px){
+ .rfm-header-inner{position:relative!important;flex-wrap:wrap!important;justify-content:space-between!important}
+ .rfm-main-nav{position:static!important;left:auto!important;top:auto!important;transform:none!important;order:3!important;width:100%!important;margin:0!important;justify-content:space-between!important;overflow-x:auto!important}
+ .rfm-lang{margin-left:auto!important}
+}
+@media(max-width:520px){.rfm-main-nav>a>.rfm-nav-icon,.rfm-main-nav>a>svg.rfm-nav-icon{width:16px!important;height:16px!important;min-width:16px!important;min-height:16px!important;flex-basis:16px!important}}
+
+/* HOME HERO — real vintage radio-shelf photograph with the Luxury charcoal veil */
+.hero{
+ background-color:#17191C!important;
+ background-image:
+  linear-gradient(90deg,rgba(17,18,19,.99) 0%,rgba(17,18,19,.95) 22%,rgba(17,18,19,.76) 40%,rgba(17,18,19,.25) 64%,rgba(17,18,19,.12) 100%),
+  linear-gradient(180deg,rgba(17,18,19,.04) 0%,rgba(17,18,19,.08) 68%,rgba(17,18,19,.55) 100%),
+  url("assets/rfm-vintage-hero.webp?v=20261209-1")!important;
+ background-size:cover,cover,cover!important;
+ background-position:center,center,right center!important;
+ background-repeat:no-repeat!important;
+}
+.hero-copy{z-index:5!important}
+.hero-visual{right:clamp(24px,5vw,90px)!important;width:clamp(210px,27vw,390px)!important;z-index:3!important}
+.hero-stickers{position:absolute;z-index:4;inset:0 0 0 40%;pointer-events:none}
+.hero-sticker{position:absolute;display:flex;align-items:center;justify-content:center;gap:5px;min-width:74px;padding:7px 10px;border:2px solid rgba(30,23,18,.9);border-radius:7px;background:linear-gradient(145deg,#F3DFB9,#C9A878);color:#1D1712;font:900 11px/1 Arial,sans-serif;letter-spacing:.03em;text-transform:uppercase;box-shadow:0 7px 16px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.72)}
+.hero-sticker b{font-size:15px;color:#a33d32}
+.hero-sticker strong{font:900 17px/1 Georgia,serif;letter-spacing:-.04em}
+.hero-sticker--80{right:9%;top:15%;transform:rotate(7deg)}
+.hero-sticker--90{right:7%;top:43%;transform:rotate(-5deg)}
+.hero-sticker--00{left:31%;top:37%;transform:rotate(-8deg)}
+.hero-sticker--rfm{right:22%;bottom:12%;transform:rotate(5deg);background:linear-gradient(145deg,#302923,#111214);border-color:#C6A875;color:#F1E9DA}
+.hero-sticker--rfm b{color:#D7A45D}
+@media(max-width:900px){.hero{background-position:center,center,64% center!important}.hero-visual{width:clamp(170px,30vw,280px)!important;right:2%!important;opacity:.88}.hero-stickers{left:46%;opacity:.9}.hero-sticker{min-width:58px;padding:6px 7px;font-size:9px}.hero-sticker strong{font-size:14px}}
+@media(max-width:600px){.hero{background-image:linear-gradient(90deg,rgba(17,18,19,.96),rgba(17,18,19,.72)),linear-gradient(180deg,rgba(17,18,19,.04),rgba(17,18,19,.65)),url("assets/rfm-vintage-hero.webp?v=20261209-1")!important;background-position:center,center,62% center!important}.hero-stickers{display:none!important}.hero-visual{width:170px!important;right:-8%!important;top:68%!important;opacity:.26!important}}
