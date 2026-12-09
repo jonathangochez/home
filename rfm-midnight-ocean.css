@@ -386,3 +386,10 @@ footer{background:#141518!important}
 @keyframes rfmLogoTurn{to{transform:rotate(360deg)}}
 @keyframes rfmRingPulse{0%{transform:scale(.72);opacity:.12}45%{opacity:.65}100%{transform:scale(1.12);opacity:0}}
 @media(max-width:600px){.broadcast-art__emblem{width:94px;height:94px}.broadcast-art__emblem img{width:52px;height:52px}}
+
+/* LUXURY RADIO — high-transparency Liquid Glass override */
+.rfm-float-player{background:linear-gradient(125deg,rgba(255,255,255,.16),rgba(198,168,117,.075) 42%,rgba(18,19,21,.22))!important;border:1px solid rgba(255,255,255,.34)!important;border-top-color:rgba(255,255,255,.62)!important;box-shadow:0 24px 70px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.10)!important;backdrop-filter:blur(42px) saturate(190%)!important;-webkit-backdrop-filter:blur(42px) saturate(190%)!important}
+.rfm-float-player:before{background:linear-gradient(115deg,rgba(255,255,255,.20),transparent 38%,rgba(255,255,255,.025) 70%,rgba(198,168,117,.12))!important}
+.rfm-float-station-btn,.rfm-float-play,.rfm-float-open,.rfm-float-refresh,.rfm-float-collapse{background:rgba(255,255,255,.10)!important;border-color:rgba(255,255,255,.30)!important;backdrop-filter:blur(22px) saturate(170%)!important;-webkit-backdrop-filter:blur(22px) saturate(170%)!important}
+.rfm-float-menu{background:rgba(32,33,35,.68)!important;backdrop-filter:blur(36px) saturate(180%)!important;-webkit-backdrop-filter:blur(36px) saturate(180%)!important}
+@media(max-width:760px){.rfm-float-player{background:rgba(34,35,37,.48)!important;backdrop-filter:blur(34px) saturate(175%)!important;-webkit-backdrop-filter:blur(34px) saturate(175%)!important}}
