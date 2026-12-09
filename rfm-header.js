@@ -4,7 +4,7 @@
   function updateHeader(lang){
     const labels={es:{home:'Inicio',onair:'On-Air',contact:'Contáctanos',about:'Sobre RFM'},en:{home:'Home',onair:'On-Air',contact:'Contact us',about:'About RFM'},pt:{home:'Início',onair:'On-Air',contact:'Fale conosco',about:'Sobre a RFM'}}[lang]||null;
     if(labels) document.querySelectorAll('.rfm-main-nav [data-rfm-i18n]').forEach(el=>{const k=el.dataset.rfmI18n;if(labels[k])el.textContent=labels[k];});
-    document.querySelectorAll('.rfm-lang-current').forEach(el=>el.textContent=lang==='es'?'Español':lang==='en'?'English':'Português');
+    document.querySelectorAll('.rfm-lang-current').forEach(el=>el.textContent=lang==='es'?'ES':lang==='en'?'EN':'PT');
     document.querySelectorAll('.rfm-main-nav>a').forEach(a=>a.classList.toggle('active',a.dataset.section===sectionFor()));
   }
   document.addEventListener('DOMContentLoaded',()=>{
