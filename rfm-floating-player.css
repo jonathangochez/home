@@ -100,3 +100,10 @@
 .rfm-float-option{color:#F1E9DA!important}.rfm-float-option:hover,.rfm-float-option.active{background:rgba(198,168,117,.16)!important;color:#fff!important}
 @media(max-width:760px){.rfm-float-player{background:rgba(30,31,33,.86)!important;backdrop-filter:blur(24px) saturate(145%)!important;-webkit-backdrop-filter:blur(24px) saturate(145%)!important}}
 @media(prefers-reduced-motion:reduce){.rfm-float-player *{scroll-behavior:auto!important}}
+
+/* Mini-player alignment correction */
+.rfm-float-mini{box-sizing:border-box;align-items:center;justify-content:center}
+.rfm-float-mini::before{inset:6px;box-sizing:border-box}
+.rfm-mini-ring{inset:1px;box-sizing:border-box}
+.rfm-mini-eq{transform:translateY(1px)}
+.rfm-mini-dot{left:50%;bottom:10px;transform:translateX(-50%)}
