@@ -670,3 +670,15 @@ footer{background:#141518!important}
  .hero-sticker--90{display:none!important}
  .hero-sticker--80{top:48%!important;right:5%!important}
 }
+
+/* MOBILE FINAL — remove the detached hero emblem; the photograph carries the visual */
+@media(max-width:600px){
+ .hero-visual{display:none!important}
+ .hero{padding-bottom:clamp(54px,9vh,84px)!important}
+}
+/* CENTER THE MINI PLAYER'S DECORATIVE RINGS */
+.rfm-float-mini{position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+.rfm-float-mini::before{inset:6px!important;box-sizing:border-box!important;transform:none!important}
+.rfm-mini-ring{inset:1px!important;box-sizing:border-box!important;transform:none!important}
+.rfm-mini-eq{transform:translateY(1px)!important}
+.rfm-mini-dot{left:50%!important;bottom:10px!important;transform:translateX(-50%)!important}
