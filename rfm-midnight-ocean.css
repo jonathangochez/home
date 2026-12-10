@@ -629,3 +629,20 @@ footer{background:#141518!important}
  .hero-sticker--rfm{right:10%!important}
  .hero-visual{width:172px!important;right:-2px!important;opacity:.44!important}
 }
+
+
+/* MOBILE FINISH — keep stickers and floating player clear of the stats */
+@media(max-width:600px){
+ .hero-sticker--00{display:none!important}
+ .hero-sticker--80{top:46%!important;right:4%!important}
+ .hero-sticker--90{top:64%!important;right:5%!important}
+ .hero-mini-stats{padding-right:82px!important;gap:6px!important}
+ .hero-mini-stats strong{font-size:clamp(12px,3.4vw,15px)!important}
+ .hero-mini-stats span{font-size:8px!important;letter-spacing:.08em!important}
+ .rfm-float-mini{right:12px!important;bottom:calc(24px + env(safe-area-inset-bottom))!important;transform:scale(.74)!important;transform-origin:bottom right!important}
+}
+@media(max-width:390px){
+ .hero-mini-stats{padding-right:76px!important;gap:5px!important}
+ .hero-mini-stats span{font-size:7.5px!important}
+ .rfm-float-mini{transform:scale(.70)!important}
+}
