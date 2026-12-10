@@ -586,4 +586,34 @@ footer{background:#141518!important}
 .hero-sticker--rfm{right:22%;bottom:12%;transform:rotate(5deg);background:linear-gradient(145deg,#302923,#111214);border-color:#C6A875;color:#F1E9DA}
 .hero-sticker--rfm b{color:#D7A45D}
 @media(max-width:900px){.hero{background-position:center,center,64% center!important}.hero-visual{width:clamp(170px,30vw,280px)!important;right:2%!important;opacity:.88}.hero-stickers{left:46%;opacity:.9}.hero-sticker{min-width:58px;padding:6px 7px;font-size:9px}.hero-sticker strong{font-size:14px}}
-@media(max-width:600px){.hero{background-image:linear-gradient(90deg,rgba(17,18,19,.96),rgba(17,18,19,.72)),linear-gradient(180deg,rgba(17,18,19,.04),rgba(17,18,19,.65)),url("assets/rfm-vintage-hero.webp?v=20261209-1")!important;background-position:center,center,62% center!important}.hero-stickers{display:none!important}.hero-visual{width:170px!important;right:-8%!important;top:68%!important;opacity:.26!important}}
+@media(max-width:600px){
+ .hero{
+  min-height:clamp(720px,108svh,900px)!important;
+  padding-top:clamp(64px,10vh,92px)!important;
+  padding-bottom:clamp(42px,8vh,70px)!important;
+  background-image:
+   linear-gradient(90deg,rgba(17,18,19,.91) 0%,rgba(17,18,19,.68) 48%,rgba(17,18,19,.30) 100%),
+   linear-gradient(180deg,rgba(17,18,19,.03) 0%,rgba(17,18,19,.18) 44%,rgba(17,18,19,.78) 100%),
+   url("assets/rfm-vintage-hero.webp?v=20261209-2")!important;
+  background-size:cover,cover,auto 100%!important;
+  background-position:center,center,68% center!important;
+  background-repeat:no-repeat!important;
+ }
+ .hero-copy{max-width:100%!important;padding-top:clamp(26px,5vh,48px)!important;padding-bottom:clamp(180px,30vh,260px)!important}
+ .hero-stickers{display:block!important;inset:0 0 0 28%!important;opacity:.96!important}
+ .hero-sticker{min-width:62px!important;padding:6px 8px!important;font-size:9px!important}
+ .hero-sticker strong{font-size:14px!important}
+ .hero-sticker--80{right:5%!important;top:48%!important;transform:rotate(7deg)!important}
+ .hero-sticker--90{right:6%!important;top:63%!important;transform:rotate(-5deg)!important}
+ .hero-sticker--00{left:6%!important;top:56%!important;transform:rotate(-8deg)!important}
+ .hero-sticker--rfm{right:18%!important;bottom:8%!important;transform:rotate(5deg)!important}
+ .hero-visual{width:clamp(190px,62vw,270px)!important;right:2%!important;top:auto!important;bottom:3%!important;transform:none!important;opacity:.62!important;z-index:3!important}
+ .hero-visual__signal{left:-5%!important;bottom:18%!important}
+ .hero-visual__caption{display:none!important}
+}
+@media(max-width:390px){
+ .hero{background-position:center,center,70% center!important}
+ .hero-copy{padding-bottom:205px!important}
+ .hero-sticker--rfm{right:12%!important}
+ .hero-visual{width:190px!important;right:0!important;opacity:.55!important}
+}
