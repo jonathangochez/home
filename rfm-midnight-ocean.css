@@ -646,3 +646,20 @@ footer{background:#141518!important}
  .hero-mini-stats span{font-size:7.5px!important}
  .rfm-float-mini{transform:scale(.70)!important}
 }
+
+
+/* MOBILE MICRO-POLISH — remove overlaps in the lower hero */
+@media(max-width:600px){
+ .hero-sticker--90{top:57%!important;right:4%!important}
+ .hero-sticker--rfm{display:none!important}
+ .hero-mini-stats{position:relative!important;z-index:5!important;padding-right:10px!important}
+ .hero-mini-stats>div{position:relative!important;z-index:5!important}
+ .hero-visual{width:clamp(158px,43vw,198px)!important;right:1%!important;bottom:3%!important;opacity:.34!important}
+ .hero-visual__signal{left:-20%!important;bottom:12%!important;opacity:.82!important}
+}
+@media(max-width:390px){
+ .hero-sticker--90{top:55%!important;right:3%!important}
+ .hero-mini-stats{gap:4px!important}
+ .hero-mini-stats strong{font-size:12px!important}
+ .hero-visual{width:158px!important;opacity:.30!important}
+}
