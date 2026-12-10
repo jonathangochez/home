@@ -663,3 +663,10 @@ footer{background:#141518!important}
  .hero-mini-stats strong{font-size:12px!important}
  .hero-visual{width:158px!important;opacity:.30!important}
 }
+
+
+/* FINAL MOBILE CLEANUP — keep the genre chips unobstructed */
+@media(max-width:600px){
+ .hero-sticker--90{display:none!important}
+ .hero-sticker--80{top:48%!important;right:5%!important}
+}
