@@ -27,8 +27,6 @@
   old.replaceChildren();
   let inner=old.querySelector('.rfm-footer-inner');
   if(!inner){inner=document.createElement('div');inner.className='rfm-footer-inner';old.prepend(inner);}
-  const existingLang=document.querySelector('.rfm-lang');
-  if(existingLang)existingLang.remove();
   const section=currentSection();
   const legal=[['Términos de uso','https://terms.mygochez.com/'],['Privacidad','https://privacy.mygochez.com/'],['Cookies','https://cookies.mygochez.com/'],['Derechos de autor','https://copyright.mygochez.com/']];
   inner.innerHTML='';
@@ -46,10 +44,10 @@
   [['es','ES'],['en','EN'],['pt','PT']].forEach(([code,label])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',String(current===code));b.addEventListener('click',()=>{localStorage.setItem('rfm_lang',code);if(window.rfmApplyPageLanguage)window.rfmApplyPageLanguage(code);window.dispatchEvent(new CustomEvent('rfm:languagechange',{detail:{lang:code}}));controls.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const labelEl=document.querySelector('.rfm-lang-current');if(labelEl)labelEl.textContent=code==='es'?'Español':code==='en'?'English':'Português';});controls.append(b)});
   langCol.append(controls);const footerMeta=document.createElement('div');footerMeta.className='rfm-footer-meta';footerMeta.innerHTML='<span data-rfm-footer-copy>© '+new Date().getFullYear()+' RhythmFM Latino™ · Una radio de myGochez Network International™.</span><span data-rfm-footer-tagline>Hecho para escuchar, descubrir y conectar.</span>';langCol.append(footerMeta);inner.append(langCol);
   
-  const emblem=identity.querySelector('.rfm-emblem');
+  const emblem=identity.querySelector('.rfm-footer-emblem-ring');
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
    let ticking=false;
-   const move=()=>{const r=old.getBoundingClientRect();const progress=Math.max(-1,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));emblem.style.setProperty('--rfm-parallax',(progress*12).toFixed(1)+'px');ticking=false};
+   const move=()=>{const r=old.getBoundingClientRect();const progress=Math.max(-1,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));if(emblem)emblem.style.setProperty('--rfm-parallax',(progress*12).toFixed(1)+'px');ticking=false};
    addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(move);ticking=true}},{passive:true});move();
   }
  }
@@ -71,8 +69,7 @@
  function init(){
   const nav=document.querySelector('.rfm-main-nav');
   if(nav){
-   nav.innerHTML='';
-   links.forEach(([key,es,en,pt,url])=>{const a=document.createElement('a');a.href=url;a.dataset.section=key;a.innerHTML='<span class="rfm-dot" aria-hidden="true"></span><span>'+es+'</span>';if(key===currentSection())a.classList.add('active');nav.append(a)});
+   Array.from(nav.querySelectorAll('a')).forEach(a=>a.classList.toggle('active',a.dataset.section===currentSection()));
   }
   applyLang(window.rfmGetLanguage?window.rfmGetLanguage():(localStorage.getItem('rfm_lang')||'es'));
   if(document.querySelector('.contact-card'))document.querySelector('.contact-card').remove();
