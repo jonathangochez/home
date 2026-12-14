@@ -677,7 +677,7 @@ footer{background:#141518!important}
  .hero{padding-bottom:clamp(54px,9vh,84px)!important}
 }
 /* CENTER THE MINI PLAYER'S DECORATIVE RINGS */
-.rfm-float-mini{position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+.rfm-float-mini{align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
 .rfm-float-mini::before{inset:6px!important;box-sizing:border-box!important;transform:none!important}
 .rfm-mini-ring{inset:1px!important;box-sizing:border-box!important;transform:none!important}
 .rfm-mini-eq{transform:translateY(1px)!important}
