@@ -682,3 +682,35 @@ footer{background:#141518!important}
 .rfm-mini-ring{inset:1px!important;box-sizing:border-box!important;transform:none!important}
 .rfm-mini-eq{transform:translateY(1px)!important}
 .rfm-mini-dot{left:50%!important;bottom:10px!important;transform:translateX(-50%)!important}
+
+
+/* LUXURY LANGUAGE CHEVRON — champagne outline with a soft open/close turn */
+.rfm-lang-btn .rfm-chevron{
+ display:inline-block!important;
+ flex:0 0 7px!important;
+ width:7px!important;
+ height:7px!important;
+ margin:0 1px 3px 4px!important;
+ padding:0!important;
+ border:0!important;
+ border-right:1.5px solid #C6A875!important;
+ border-bottom:1.5px solid #C6A875!important;
+ border-radius:0!important;
+ background:none!important;
+ box-shadow:none!important;
+ font-size:0!important;
+ line-height:0!important;
+ opacity:.96!important;
+ transform:rotate(45deg)!important;
+ transform-origin:50% 50%!important;
+ transition:transform .24s cubic-bezier(.2,.7,.2,1),opacity .2s ease!important;
+}
+.rfm-lang.open .rfm-lang-btn .rfm-chevron,
+.rfm-lang:hover .rfm-lang-btn .rfm-chevron,
+.rfm-lang:focus-within .rfm-lang-btn .rfm-chevron{
+ transform:rotate(225deg)!important;
+ opacity:1!important;
+}
+@media(prefers-reduced-motion:reduce){
+ .rfm-lang-btn .rfm-chevron{transition:none!important}
+}
