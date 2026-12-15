@@ -2,7 +2,7 @@
 (function(){
  const LINKS = {
   home:'https://www.mygochez.com/',
-  live:'https://www.mygochez.com/live',
+  live:'https://mygochez.com/live',
   onair:'https://radio.mygochez.com/',
   about:'https://about.mygochez.com/',
   contact:'https://contacto.mygochez.com/'
