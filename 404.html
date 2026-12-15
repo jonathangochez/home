@@ -109,6 +109,33 @@ a.primary{border:0;color:#09030b;background:linear-gradient(90deg,var(--pink),#f
   55%{transform:scale(1.008);filter:brightness(1.08)}
 }
 @media(max-width:600px){.card{padding:42px 22px 36px;border-radius:22px}.logo{width:68px;height:68px}}
+
+/* Luxury Radio 404 refinement — align the error page with the new identity */
+:root{--pink:#c6a875;--cyan:#a96f4f;--text:#f1e9da;--muted:#b8b0a4}
+body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 50% 18%,rgba(198,168,117,.08),transparent 34%),linear-gradient(145deg,#101214,#1b1d20 54%,#111315);color:var(--text)}
+body:before{opacity:.10;background:linear-gradient(rgba(241,233,218,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(241,233,218,.02) 1px,transparent 1px);background-size:56px 56px}
+.card{width:min(900px,calc(100% - 32px));padding:58px 42px 48px;border:1px solid rgba(198,168,117,.26);border-radius:24px;background:linear-gradient(145deg,rgba(35,37,40,.96),rgba(21,23,25,.96));backdrop-filter:blur(18px);box-shadow:0 28px 90px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.035)}
+.logo{background:#17191c;border:1px solid rgba(198,168,117,.38);box-shadow:0 8px 28px rgba(0,0,0,.3)}
+.eyebrow{color:var(--live-champagne,#c6a875);letter-spacing:.24em}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;letter-spacing:-.045em;color:var(--text);text-shadow:none;animation:none}
+h1 span{color:#c6a875}
+h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;color:var(--text)}
+p{color:#c4bcae}
+.count,.percent{color:rgba(241,233,218,.5)}
+.progress{background:rgba(255,255,255,.08)}
+.progress span{background:linear-gradient(90deg,#a96f4f,#c6a875);box-shadow:none}
+a{border:1px solid rgba(198,168,117,.3);background:rgba(255,255,255,.025);color:var(--text)}
+a:hover{border-color:#c6a875;box-shadow:0 8px 25px rgba(0,0,0,.18)}
+a.primary{background:linear-gradient(120deg,#b18a55,#d0b985);color:#17191c;box-shadow:none}
+.frequency{color:rgba(241,233,218,.34)}
+.waves i{background:#c6a875;box-shadow:none}
+.waves i:nth-child(2),.waves i:nth-child(4){background:#a96f4f;box-shadow:none}
+.neon-orbit{animation:orbit 28s linear infinite}
+.neon-orbit:before,.neon-orbit:after{border-color:rgba(198,168,117,.12);box-shadow:none}
+.neon-orbit:after{border-color:rgba(169,111,79,.09);box-shadow:none}
+.neon-sweep{background:linear-gradient(90deg,transparent,rgba(198,168,117,.25),rgba(169,111,79,.3));box-shadow:none}
+@media(max-width:600px){.card{padding:42px 22px 36px;border-radius:20px}}
+
 </style>
 </head>
 
@@ -116,7 +143,7 @@ a.primary{border:0;color:#09030b;background:linear-gradient(90deg,var(--pink),#f
 <main class="card">
   <div class="neon-orbit" aria-hidden="true"><div class="neon-sweep"></div></div>
 
-  <img class="logo" src="/logo.png" alt="RhythmFM Latino">
+  <img class="logo" src="/assets/rfm-logo.png" alt="RhythmFM Latino">
 
   <div class="eyebrow" id="eyebrow">RhythmFM Latino · Señal digital</div>
   <h1>4<span>0</span>4</h1>
@@ -173,7 +200,7 @@ a.primary{border:0;color:#09030b;background:linear-gradient(90deg,var(--pink),#f
   // Prefer the site's saved language; otherwise use the browser language.
   let lang = null;
   try {
-    const saved = localStorage.getItem("rfm-language") ||
+    const cookieMatch = document.cookie.match(/(?:^|;\\s*)rfm_lang=(es|en|pt)(?:;|$)/);\n    const saved = (cookieMatch && cookieMatch[1]) || localStorage.getItem("rfm_lang") || localStorage.getItem("rfm-language") ||
                   localStorage.getItem("rfmLang") ||
                   localStorage.getItem("language");
     if (saved) {
