@@ -139,6 +139,8 @@
  }
  function applyLang(lang){
   const valid=I18N[lang]?lang:'es';
+  document.documentElement.lang=valid;
+  if(window.rfmApplyPageLanguage)window.rfmApplyPageLanguage(valid);
   translateFooter(valid);
   document.querySelectorAll('.rfm-main-nav>a').forEach(a=>a.classList.toggle('active',a.dataset.section===currentSection()));
  }
