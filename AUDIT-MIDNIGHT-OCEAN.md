@@ -120,3 +120,21 @@ Las cuatro ramas están por delante de `main`; la comparación reportó 7 commit
 - Cambios aplicados a Home, About, Contacto y On-Air en `redesign/midnight-ocean`.
 - Pendiente: revisión visual en los cuatro previews y, si el fondo claro del PNG aún produce halo, preparar un recurso PNG/SVG con transparencia real.
 - No se modificó `main`, no hubo merge ni despliegue a producción.
+
+## Tercera etapa — ajustes Luxury Radio (2026-12-14)
+
+- Confirmada y normalizada la navegación superior en los sitios: Inicio → Home, Live → `https://mygochez.com/live`, On-Air → `https://radio.mygochez.com/`, Contacto → `https://contacto.mygochez.com/`.
+- Corregida la navegación de `gracias.html`: orden estándar, etiquetas `data-rfm-nav`, destino canónico de Live y firma `LUXURY STYLE`.
+- Restaurados los colores originales del logo del footer en los cuatro repositorios; eliminados los filtros de escala de grises y la mezcla multiply.
+- Home: refinada la programación visible como “RFM Classics” en ES/EN/PT, retiradas las referencias visibles a “After Dark” y “neón”, y centrados los tres indicadores de portada.
+- Home: se mantiene la fotografía vintage de radio en el hero y la ilustración de streaming premium en la sección destacada; se oculta el estilo heredado de Discman.
+- Live: la ruta `/live` conserva su rewrite y la página deja de presentarse como 404; ahora funciona como landing audiovisual de RFM con acceso al canal oficial de YouTube.
+- On-Air: integrada la sección informativa inferior mediante un divisor horizontal completo y tarjetas coherentes con la paleta Luxury.
+- Actualizados los parámetros de caché de CSS/JS en las páginas modificadas.
+- Los cambios se realizaron únicamente en `redesign/luxury-radio`; no se modificó `main`, no se abrió PR, no se hizo merge ni se desplegó.
+
+### Validación pendiente
+- QA visual real en navegador, desktop y móvil.
+- Comprobar los enlaces y la traducción ES/EN/PT en producción/previews.
+- Probar reproducción, selección de emisoras y metadatos en On-Air.
+- Verificar el formulario y reCAPTCHA de Contacto, incluyendo la página de confirmación.
