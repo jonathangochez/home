@@ -28,11 +28,18 @@
     en:{home:'Home',live:'Live',onair:'On-Air',contact:'Contact'},
     pt:{home:'Início',live:'Live',onair:'On-Air',contact:'Contato'}
   };
+  const NAV_URLS = {
+    home:'https://www.mygochez.com/',
+    live:'https://mygochez.com/live',
+    onair:'https://radio.mygochez.com/',
+    contact:'https://contacto.mygochez.com/'
+  };
   function updateHeader(lang){
     const labels = NAV[lang] || NAV.es;
     document.querySelectorAll('.rfm-main-nav [data-rfm-nav]').forEach(el => {
       const key = el.dataset.rfmNav;
       if(labels[key]) { const label = el.querySelector('span'); if(label) label.textContent = labels[key]; else el.textContent = labels[key]; }
+      if(NAV_URLS[key]) el.setAttribute('href', NAV_URLS[key]);
     });
     document.querySelectorAll('.rfm-lang-current').forEach(el => el.textContent = lang==='es'?'ES':lang==='en'?'EN':'PT');
     document.querySelectorAll('.rfm-main-nav>a').forEach(a => a.classList.toggle('active', a.dataset.section === sectionFor()));
@@ -71,6 +78,7 @@
       btn?.setAttribute('aria-expanded','false');
     }));
   }
+  window.addEventListener('rfm:languagechange', e => updateHeader(e.detail?.lang || get()));
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded',init,{once:true});
   else init();
 })();
