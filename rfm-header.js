@@ -1,7 +1,7 @@
 (function(){
   const COOKIE = 'rfm_lang';
   function cookieLanguage(){
-    const match = document.cookie.match(/(?:^|;\\s*)rfm_lang=(es|en|pt)(?:;|$)/);
+    const match = document.cookie.match(/(?:^|;\s*)rfm_lang=(es|en|pt)(?:;|$)/);
     return match ? match[1] : null;
   }
   const get = () => cookieLanguage() || localStorage.getItem(COOKIE) || 'es';
