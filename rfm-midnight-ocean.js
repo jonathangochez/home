@@ -21,9 +21,9 @@
   ['copyright','Derechos de autor','https://copyright.mygochez.com/']
  ];
  const I18N={
-  es:{explore:'Explora',connect:'Conecta',information:'Información',home:'Inicio',live:'Live',onair:'On-Air',about:'Sobre RFM',contact:'Contacto',terms:'Términos de uso',privacy:'Privacidad',cookies:'Cookies',copyright:'Derechos de autor',email:'Correo',footerCopy:'Una radio de myGochez Network International™.',footerTagline:'Hecho para escuchar, descubrir y conectar.'},
-  en:{explore:'Explore',connect:'Connect',information:'Information',home:'Home',live:'Live',onair:'On-Air',about:'About RFM',contact:'Contact',terms:'Terms of use',privacy:'Privacy',cookies:'Cookies',copyright:'Copyright',email:'Email',footerCopy:'A radio station by myGochez Network International™.',footerTagline:'Made to listen, discover, and connect.'},
-  pt:{explore:'Explore',connect:'Conecte-se',information:'Informações',home:'Início',live:'Live',onair:'On-Air',about:'Sobre a RFM',contact:'Contato',terms:'Termos de uso',privacy:'Privacidade',cookies:'Cookies',copyright:'Direitos autorais',email:'E-mail',footerCopy:'Uma rádio da myGochez Network International™.',footerTagline:'Feita para ouvir, descobrir e conectar.'}
+  es:{explore:'Explora',connect:'Conecta',information:'Información',language:'Idioma',home:'Inicio',live:'Live',onair:'On-Air',about:'Sobre RFM',contact:'Contacto',terms:'Términos de uso',privacy:'Privacidad',cookies:'Cookies',copyright:'Derechos de autor',email:'Correo',footerCopy:'Una radio de myGochez Network International™.',footerTagline:'Hecho para escuchar, descubrir y conectar.'},
+  en:{explore:'Explore',connect:'Connect',information:'Information',language:'Language',home:'Home',live:'Live',onair:'On-Air',about:'About RFM',contact:'Contact',terms:'Terms of use',privacy:'Privacy',cookies:'Cookies',copyright:'Copyright',email:'Email',footerCopy:'A radio station by myGochez Network International™.',footerTagline:'Made to listen, discover, and connect.'},
+  pt:{explore:'Explore',connect:'Conecte-se',information:'Informações',language:'Idioma',home:'Início',live:'Live',onair:'On-Air',about:'Sobre a RFM',contact:'Contato',terms:'Termos de uso',privacy:'Privacidade',cookies:'Cookies',copyright:'Direitos autorais',email:'E-mail',footerCopy:'Uma rádio da myGochez Network International™.',footerTagline:'Feita para ouvir, descobrir e conectar.'}
  };
  function currentLanguage(){
   return window.rfmGetLanguage?window.rfmGetLanguage():(localStorage.getItem('rfm_lang')||'es');
