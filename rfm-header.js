@@ -32,7 +32,7 @@
     const labels = NAV[lang] || NAV.es;
     document.querySelectorAll('.rfm-main-nav [data-rfm-nav]').forEach(el => {
       const key = el.dataset.rfmNav;
-      if(labels[key]) el.textContent = labels[key];
+      if(labels[key]) { const label = el.querySelector('span'); if(label) label.textContent = labels[key]; else el.textContent = labels[key]; }
     });
     document.querySelectorAll('.rfm-lang-current').forEach(el => el.textContent = lang==='es'?'ES':lang==='en'?'EN':'PT');
     document.querySelectorAll('.rfm-main-nav>a').forEach(a => a.classList.toggle('active', a.dataset.section === sectionFor()));
