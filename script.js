@@ -81,6 +81,7 @@
     index:{es:'RhythmFM Latino — Tu ritmo, tu radio',en:'RhythmFM Latino — Your rhythm, your radio',pt:'RhythmFM Latino — Seu ritmo, sua rádio'},
     onair:{es:'On-Air | RhythmFM Latino',en:'On-Air | RhythmFM Latino',pt:'On-Air | RhythmFM Latino'},
     tv:{es:'RFM TV — Rhythm FM Latino',en:'RFM TV — Rhythm FM Latino',pt:'RFM TV — Rhythm FM Latino'},
+    live:{es:'Live | RhythmFM Latino',en:'Live | RhythmFM Latino',pt:'Live | RhythmFM Latino'},
     contact:{es:'Contáctanos | RhythmFM Latino',en:'Contact us | RhythmFM Latino',pt:'Fale conosco | RhythmFM Latino'},
     about:{es:'Sobre nosotros | RhythmFM Latino',en:'About us | RhythmFM Latino',pt:'Sobre nós | RhythmFM Latino'},
     thanks:{es:'Gracias | RhythmFM Latino',en:'Thank you | RhythmFM Latino',pt:'Obrigado | RhythmFM Latino'},
@@ -106,7 +107,7 @@
   Object.assign(T.es,{navLive:'Live',liveStatus:'La señal visual de RFM está en preparación.',listenOnAir:'Escuchar On-Air'});
   function pageKey(){
     const f=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-    if(f==='index.html'||f===''||f==='live'||f==='live.html') return f==='live'||f==='live.html'?'tv':'index'; if(f==='on-air.html') return 'onair'; if(f==='rfm-tv.html') return 'tv'; if(f==='contacto.html') return 'contact'; if(f==='gracias.html') return 'thanks'; if(f==='about.html') return 'about'; if(f==='programacion.html') return 'program'; if(f==='estilos.html') return 'styles'; return 'legal';
+    if(f==='index.html'||f==='') return 'index'; if(f==='live'||f==='live.html') return 'live'; if(f==='on-air.html') return 'onair'; if(f==='rfm-tv.html') return 'tv'; if(f==='contacto.html') return 'contact'; if(f==='gracias.html') return 'thanks'; if(f==='about.html') return 'about'; if(f==='programacion.html') return 'program'; if(f==='estilos.html') return 'styles'; return 'legal';
   }
   function setText(el,text){ if(el && text!=null){ el.textContent=text; } }
   function applyLang(lang){
