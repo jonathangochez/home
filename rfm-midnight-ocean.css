@@ -714,3 +714,11 @@ footer{background:#141518!important}
 @media(prefers-reduced-motion:reduce){
  .rfm-lang-btn .rfm-chevron{transition:none!important}
 }
+
+/* FINAL LUXURY HOME POLISH — balanced metrics, no legacy Discman treatment */
+.hero-mini-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:center!important;gap:clamp(10px,2.4vw,28px)!important;padding-right:0!important}
+.hero-mini-stats>div{align-items:center!important;justify-content:center!important;text-align:center!important}
+.hero-mini-stats strong,.hero-mini-stats span{text-align:center!important}
+.discman-art{display:none!important}
+@media(max-width:600px){.hero-mini-stats{padding-right:0!important;gap:8px!important}.hero-mini-stats strong{font-size:clamp(12px,3.5vw,15px)!important}.hero-mini-stats span{font-size:8px!important;letter-spacing:.04em!important}}
+@media(max-width:390px){.hero-mini-stats{gap:5px!important}.hero-mini-stats span{font-size:7.5px!important}}
