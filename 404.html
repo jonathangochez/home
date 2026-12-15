@@ -200,7 +200,7 @@ a.primary{background:linear-gradient(120deg,#b18a55,#d0b985);color:#17191c;box-s
   // Prefer the site's saved language; otherwise use the browser language.
   let lang = null;
   try {
-    const cookieMatch = document.cookie.match(/(?:^|;\\s*)rfm_lang=(es|en|pt)(?:;|$)/);\n    const saved = (cookieMatch && cookieMatch[1]) || localStorage.getItem("rfm_lang") || localStorage.getItem("rfm-language") ||
+    const cookieMatch = document.cookie.match(/(?:^|;\s*)rfm_lang=(es|en|pt)(?:;|$)/);\n    const saved = (cookieMatch && cookieMatch[1]) || localStorage.getItem("rfm_lang") || localStorage.getItem("rfm-language") ||
                   localStorage.getItem("rfmLang") ||
                   localStorage.getItem("language");
     if (saved) {
