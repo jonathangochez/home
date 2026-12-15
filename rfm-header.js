@@ -1,25 +1,76 @@
 (function(){
- const get=()=>window.rfmGetLanguage?window.rfmGetLanguage():(localStorage.getItem('rfm_lang')||'es');
- const sectionFor=()=>{const f=(location.pathname.split('/').pop()||'index.html').toLowerCase();return f==='index.html'||f===''?'home':f==='on-air.html'?'onair':f==='rfm-tv.html'?'tv':f==='contacto.html'||f==='gracias.html'?'contact':f==='about.html'?'about':['programacion.html','estilos.html'].includes(f)?'onair':['terms.html','privacy.html','cookies.html','copyright.html'].includes(f)?'about':null;};
- function updateHeader(lang){
-  const labels={es:{home:'Inicio',onair:'On-Air',contact:'Contáctanos',about:'Sobre RFM'},en:{home:'Home',onair:'On-Air',contact:'Contact us',about:'About RFM'},pt:{home:'Início',onair:'On-Air',contact:'Fale conosco',about:'Sobre a RFM'}}[lang]||null;
-  if(labels)document.querySelectorAll('.rfm-main-nav [data-rfm-i18n]').forEach(el=>{const k=el.dataset.rfmI18n;if(labels[k])el.textContent=labels[k];});
-  document.querySelectorAll('.rfm-lang-current').forEach(el=>el.textContent=lang==='es'?'ES':lang==='en'?'EN':'PT');
-  document.querySelectorAll('.rfm-main-nav>a').forEach(a=>a.classList.toggle('active',a.dataset.section===sectionFor()));
- }
- function init(){
-  const wrap=document.querySelector('.rfm-lang');if(!wrap||wrap.dataset.rfmDropdownReady==='1')return;
-  wrap.dataset.rfmDropdownReady='1';const btn=wrap.querySelector('.rfm-lang-btn');
-  updateHeader(get());
-  btn?.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const open=wrap.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});
-  document.addEventListener('click',e=>{if(!wrap.contains(e.target)){wrap.classList.remove('open');btn?.setAttribute('aria-expanded','false');}});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){wrap.classList.remove('open');btn?.setAttribute('aria-expanded','false');btn?.focus();}});
-  wrap.querySelectorAll('[data-rfm-lang]').forEach(b=>b.addEventListener('click',()=>{
-   const lang=b.dataset.rfmLang;localStorage.setItem('rfm_lang',lang);updateHeader(lang);
-   if(window.rfmApplyPageLanguage)window.rfmApplyPageLanguage(lang);
-   window.dispatchEvent(new CustomEvent('rfm:languagechange',{detail:{lang}}));
-   wrap.classList.remove('open');btn?.setAttribute('aria-expanded','false');
-  }));
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+  const COOKIE = 'rfm_lang';
+  function cookieLanguage(){
+    const match = document.cookie.match(/(?:^|;\\s*)rfm_lang=(es|en|pt)(?:;|$)/);
+    return match ? match[1] : null;
+  }
+  const get = () => cookieLanguage() || localStorage.getItem(COOKIE) || 'es';
+  function save(lang){
+    if(!['es','en','pt'].includes(lang)) return;
+    try { localStorage.setItem(COOKIE, lang); } catch(e) {}
+    try { document.cookie = COOKIE + '=' + lang + '; Path=/; Domain=.mygochez.com; Max-Age=31536000; SameSite=Lax; Secure'; } catch(e) {}
+  }
+  window.rfmSaveLanguage = save;
+  const sectionFor = () => {
+    const host = location.hostname.toLowerCase();
+    const path = location.pathname.toLowerCase();
+    if(host === 'radio.mygochez.com') return 'onair';
+    if(host === 'contacto.mygochez.com') return 'contact';
+    if(host === 'about.mygochez.com') return 'about';
+    if(path === '/live' || path.startsWith('/live/')) return 'live';
+    if(path.includes('/tv') || path.includes('live')) return 'live';
+    if(path.includes('contact') || path.includes('gracias')) return 'contact';
+    if(path.includes('about') || path.includes('terms') || path.includes('privacy') || path.includes('cookies') || path.includes('copyright')) return 'about';
+    return 'home';
+  };
+  const NAV = {
+    es:{home:'Inicio',live:'Live',onair:'On-Air',contact:'Contacto'},
+    en:{home:'Home',live:'Live',onair:'On-Air',contact:'Contact'},
+    pt:{home:'Início',live:'Live',onair:'On-Air',contact:'Contato'}
+  };
+  function updateHeader(lang){
+    const labels = NAV[lang] || NAV.es;
+    document.querySelectorAll('.rfm-main-nav [data-rfm-nav]').forEach(el => {
+      const key = el.dataset.rfmNav;
+      if(labels[key]) el.textContent = labels[key];
+    });
+    document.querySelectorAll('.rfm-lang-current').forEach(el => el.textContent = lang==='es'?'ES':lang==='en'?'EN':'PT');
+    document.querySelectorAll('.rfm-main-nav>a').forEach(a => a.classList.toggle('active', a.dataset.section === sectionFor()));
+  }
+  function init(){
+    const wrap = document.querySelector('.rfm-lang');
+    if(!wrap || wrap.dataset.rfmDropdownReady === '1') return;
+    wrap.dataset.rfmDropdownReady = '1';
+    const btn = wrap.querySelector('.rfm-lang-btn');
+    updateHeader(get());
+    btn?.addEventListener('click', e => {
+      e.preventDefault(); e.stopPropagation();
+      const open = wrap.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', e => {
+      if(!wrap.contains(e.target)){
+        wrap.classList.remove('open');
+        btn?.setAttribute('aria-expanded','false');
+      }
+    });
+    document.addEventListener('keydown', e => {
+      if(e.key === 'Escape'){
+        wrap.classList.remove('open');
+        btn?.setAttribute('aria-expanded','false');
+        btn?.focus();
+      }
+    });
+    wrap.querySelectorAll('[data-rfm-lang]').forEach(b => b.addEventListener('click', () => {
+      const lang = b.dataset.rfmLang;
+      save(lang);
+      updateHeader(lang);
+      if(window.rfmApplyPageLanguage) window.rfmApplyPageLanguage(lang);
+      window.dispatchEvent(new CustomEvent('rfm:languagechange',{detail:{lang}}));
+      wrap.classList.remove('open');
+      btn?.setAttribute('aria-expanded','false');
+    }));
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded',init,{once:true});
+  else init();
 })();
