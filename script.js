@@ -123,6 +123,6 @@
   }
   window.RFM_I18N=T;
   window.rfmApplyPageLanguage=applyLang;
-  window.rfmGetLanguage=()=>{const m=document.cookie.match(/(?:^|;\\s*)rfm_lang=(es|en|pt)(?:;|$)/);return (m&&m[1])||localStorage.getItem('rfm_lang')||((navigator.language||'es').toLowerCase().startsWith('pt')?'pt':(navigator.language||'es').toLowerCase().startsWith('en')?'en':'es');};
+  window.rfmGetLanguage=()=>{const m=document.cookie.match(/(?:^|;\s*)rfm_lang=(es|en|pt)(?:;|$)/);return (m&&m[1])||localStorage.getItem('rfm_lang')||((navigator.language||'es').toLowerCase().startsWith('pt')?'pt':(navigator.language||'es').toLowerCase().startsWith('en')?'en':'es');};
   document.addEventListener('DOMContentLoaded',()=>applyLang(window.rfmGetLanguage()));
 })();
