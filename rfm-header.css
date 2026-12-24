@@ -38,16 +38,9 @@
   .rfm-main-nav{width:100%;}
 }
 
-/* Christmas 2026 — visible Santa hat perched on the RFM logo */
+/* Christmas 2026 — soft curved Santa hat with dangling pom-pom */
 .rfm-brand{position:relative;isolation:isolate;overflow:visible;}
 .rfm-brand img{position:relative;z-index:1;}
-.rfm-brand::before{content:"";position:absolute;z-index:4;left:7px;top:10px;width:29px;height:8px;border-radius:10px;background:linear-gradient(180deg,#fff 0%,#f7f3f7 55%,#d8d0dc 100%);transform:rotate(-24deg);box-shadow:0 2px 3px rgba(0,0,0,.35);}
-.rfm-brand::after{content:"";position:absolute;z-index:5;left:11px;top:-5px;width:31px;height:24px;border-radius:85% 12% 8% 8%;background:linear-gradient(135deg,#ff5962 0%,#e50927 55%,#a80020 100%);clip-path:polygon(0 100%,100% 100%,73% 0,57% 4%);transform:rotate(-17deg);transform-origin:bottom left;filter:drop-shadow(1px 2px 2px rgba(0,0,0,.45));}
-.rfm-brand-copy{position:relative;z-index:1;}
-
-/* Christmas 2026 — visible Santa hat perched on the RFM logo */
-.rfm-brand{position:relative;isolation:isolate;overflow:visible;}
-.rfm-brand img{position:relative;z-index:1;}
-.rfm-brand::before{content:"";position:absolute;z-index:4;left:7px;top:10px;width:29px;height:8px;border-radius:10px;background:linear-gradient(180deg,#fff 0%,#f7f3f7 55%,#d8d0dc 100%);transform:rotate(-24deg);box-shadow:0 2px 3px rgba(0,0,0,.35);}
-.rfm-brand::after{content:"";position:absolute;z-index:5;left:11px;top:-5px;width:31px;height:24px;border-radius:85% 12% 8% 8%;background:linear-gradient(135deg,#ff5962 0%,#e50927 55%,#a80020 100%);clip-path:polygon(0 100%,100% 100%,73% 0,57% 4%);transform:rotate(-17deg);transform-origin:bottom left;filter:drop-shadow(1px 2px 2px rgba(0,0,0,.45));}
+.rfm-brand::before{content:"";position:absolute;z-index:4;left:7px;top:5px;width:25px;height:7px;border-radius:9px;background:linear-gradient(180deg,#fff 0%,#f5f0f5 55%,#d7ceda 100%);transform:rotate(-25deg);box-shadow:0 1px 3px rgba(0,0,0,.38);}
+.rfm-brand::after{content:"";position:absolute;z-index:5;left:10px;top:-1px;width:28px;height:19px;border-radius:75% 22% 12% 12%;background:radial-gradient(circle at 96% 92%,#fff 0 3px,rgba(255,255,255,.92) 3.5px 4.5px,transparent 5px),linear-gradient(135deg,#ff5962 0%,#e50927 58%,#a80020 100%);clip-path:polygon(0 100%,10% 60%,30% 26%,60% 5%,80% 0,76% 42%,100% 100%);transform:rotate(-16deg);transform-origin:bottom left;filter:drop-shadow(1px 2px 2px rgba(0,0,0,.4));}
 .rfm-brand-copy{position:relative;z-index:1;}
